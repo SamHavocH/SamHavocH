@@ -46,13 +46,6 @@
 
 ---
 
-## 📈 GitHub Stats
-<a href="https://github.com/SamHavocH" title="Perfil do Sam">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SamHavocH&theme=dracula&show_icons=true" />
-</a>
-
----
-
 ## 📫 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-ferreira-da-silva-neto-data-engineer/)
