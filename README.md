@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=SEU-USUARIO-GITHUB&color=006bed)
+![](https://komarev.com/ghpvc/?username=SamHavocH&color=006bed)
 
 ## 👋 Sobre mim
 
